@@ -58,6 +58,7 @@ db.insert("users", null, values);
 ```
 
 ## Step 4: Read Data
+```java
 Cursor cursor = db.query("users", null, null, null, null, null, null);
 
 while (cursor.moveToNext()) {
@@ -67,6 +68,7 @@ cursor.close();
 ```
 
 ## Step 5: Update Data
+```java
 ContentValues values = new ContentValues();
 values.put("name", "Jane Doe");
 
@@ -74,5 +76,6 @@ db.update("users", values, "id = ?", new String[]{"1"});
 ```
 
 ## Step 6: Delete Data
+```java
 db.delete("users", "id = ?", new String[]{"1"});
 ```
