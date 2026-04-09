@@ -40,6 +40,8 @@ public class MyDatabaseHelper extends SQLiteOpenHelper {
     }
 }
 
+```
+
 ## Step 2: Open the Database
 
 ```java
