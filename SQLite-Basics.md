@@ -43,7 +43,7 @@ public class MyDatabaseHelper extends SQLiteOpenHelper {
 ## Step 2: Open the Database
 
 ```java
-SQLiteDatabase db = dbHelper.getWritableDatabase();
+SQLiteDatabase db = dbHelper.getWritableDatabase();```
 
 ContentValues values = new ContentValues();
 values.put("name", "John Doe");
