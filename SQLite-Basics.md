@@ -44,3 +44,4 @@ public class MyDatabaseHelper extends SQLiteOpenHelper {
 
 ```java
 SQLiteDatabase db = dbHelper.getWritableDatabase();
+```
