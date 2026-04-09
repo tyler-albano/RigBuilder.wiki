@@ -47,3 +47,32 @@ public class MyDatabaseHelper extends SQLiteOpenHelper {
 ```java
 SQLiteDatabase db = dbHelper.getWritableDatabase();
 ```
+
+## Step 3: Insert Data
+
+```java
+ContentValues values = new ContentValues();
+values.put("name", "John Doe");
+
+db.insert("users", null, values);
+```
+
+## Step 4: Read Data
+Cursor cursor = db.query("users", null, null, null, null, null, null);
+
+while (cursor.moveToNext()) {
+    String name = cursor.getString(cursor.getColumnIndex("name"));
+}
+cursor.close();
+```
+
+## Step 5: Update Data
+ContentValues values = new ContentValues();
+values.put("name", "Jane Doe");
+
+db.update("users", values, "id = ?", new String[]{"1"});
+```
+
+## Step 6: Delete Data
+db.delete("users", "id = ?", new String[]{"1"});
+```
